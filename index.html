@@ -4,7 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Management System</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/login.css">
+    <!-- Google Sign-In -->
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
 </head>
 <body>
 
@@ -13,8 +17,71 @@
         <h1>&#127891; Student Management System</h1>
         <div class="nav-links">
             <a href="index.html">Home</a>
+            <!-- Login button / User display -->
+            <button class="btn-login" id="loginBtn" onclick="toggleLoginPanel()">&#128274; Login</button>
+            <div class="user-info" id="userInfo" style="display:none;">
+                <img id="userAvatar" class="user-avatar" src="" alt="">
+                <span id="userName"></span>
+                <button class="btn-logout" onclick="logout()">Logout</button>
+            </div>
         </div>
     </nav>
+
+    <!-- Login Side Panel (slides from right) -->
+    <div class="login-overlay" id="loginOverlay" onclick="closeLoginPanel()"></div>
+    <div class="login-panel" id="loginPanel">
+        <div class="login-panel-header">
+            <h2>&#128274; Login</h2>
+            <button class="login-close-btn" onclick="closeLoginPanel()">&times;</button>
+        </div>
+
+        <div class="login-panel-body">
+            <!-- Google Login Section -->
+            <div class="login-section">
+                <p class="login-section-label">Sign in with Google</p>
+                <div id="googleSignInBtn" class="google-btn-wrapper">
+                    <!-- Google button renders here -->
+                </div>
+            </div>
+
+            <div class="login-divider">
+                <span>OR</span>
+            </div>
+
+            <!-- Email OTP Login Section -->
+            <div class="login-section">
+                <p class="login-section-label">Sign in with Email OTP</p>
+
+                <!-- Step 1: Enter email -->
+                <div id="otpStep1">
+                    <div class="login-form-group">
+                        <label for="otpEmail">Email Address</label>
+                        <input type="email" id="otpEmail" placeholder="you@example.com" autocomplete="email">
+                    </div>
+                    <button class="btn btn-primary login-full-btn" id="sendOtpBtn" onclick="sendOtp()">
+                        Send OTP
+                    </button>
+                </div>
+
+                <!-- Step 2: Enter OTP -->
+                <div id="otpStep2" style="display:none;">
+                    <p class="otp-sent-msg" id="otpSentMsg">OTP sent to <strong id="otpSentEmail"></strong></p>
+                    <div class="login-form-group">
+                        <label for="otpCode">Enter 6-digit OTP</label>
+                        <input type="text" id="otpCode" placeholder="123456" maxlength="6" autocomplete="one-time-code"
+                               pattern="[0-9]{6}" inputmode="numeric">
+                    </div>
+                    <button class="btn btn-primary login-full-btn" id="verifyOtpBtn" onclick="verifyOtp()">
+                        Verify &amp; Login
+                    </button>
+                    <button class="btn-text" onclick="backToEmail()">&#8592; Change email</button>
+                </div>
+            </div>
+
+            <!-- Status message -->
+            <div class="login-status" id="loginStatus"></div>
+        </div>
+    </div>
 
     <!-- Main Content -->
     <div class="container">
@@ -50,5 +117,6 @@
         </div>
     </div>
 
+    <script src="js/login.js"></script>
 </body>
 </html>
