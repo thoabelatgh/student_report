@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report - Class</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar no-print report-navbar">
+        <div class="report-navbar-left">
+            <h1>&#127891; Student Management System</h1>
+        </div>
+        <div class="report-navbar-center">
+            <a href="#" onclick="history.back(); return false;">&larr; Go Back</a>
+        </div>
+        <div class="nav-links report-navbar-right">
+            <a href="index.html">Home</a>
+            <a href="#" id="studentsLink">Manage Students</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="page-header no-print">
+            <h2 id="reportTitle">Class Report</h2>
+            <button class="btn btn-info" onclick="window.print()">&#128424; Print Report</button>
+        </div>
+
+        <!-- Summary Cards -->
+        <div class="report-summary" id="reportSummary"></div>
+
+        <!-- Report Table -->
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Reg No</th>
+                        <th>Name</th>
+                        <th>Math</th>
+                        <th>Science</th>
+                        <th>English</th>
+                        <th>History</th>
+                        <th>Geography</th>
+                        <th>Total</th>
+                        <th>Average</th>
+                        <th>Grade</th>
+                    </tr>
+                </thead>
+                <tbody id="reportTable">
+                    <tr>
+                        <td colspan="10" class="empty-state">
+                            <div class="icon">&#128203;</div>
+                            <p>Loading report...</p>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script>
+        initReportPage();
+    </script>
+</body>
+</html>

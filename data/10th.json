@@ -1,0 +1,38 @@
+[
+    {
+        "regno": "10002",
+        "name": "Chaithra Dhanduguri",
+        "math": 98,
+        "science": 99,
+        "english": 90,
+        "history": 95,
+        "geography": 76
+    },
+    {
+        "regno": "10003",
+        "name": "Rajesh Nambiar",
+        "math": 95,
+        "science": 97,
+        "english": 93,
+        "history": 91,
+        "geography": 96
+    },
+    {
+        "regno": "10004",
+        "name": "Fatima Khan",
+        "math": 62,
+        "science": 58,
+        "english": 70,
+        "history": 65,
+        "geography": 60
+    },
+    {
+        "regno": "10005",
+        "name": "Suresh Iyer",
+        "math": 94,
+        "science": 81,
+        "english": 78,
+        "history": 98,
+        "geography": 80
+    }
+]

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students - Class</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h1>&#127891; Student Management System</h1>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#" id="reportLink">View Report</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="page-header students-page-header">
+            <h2 id="pageTitle">Class Students</h2>
+            <a href="#" class="go-back-middle" onclick="history.back(); return false;">&larr; Go Back</a>
+            <button class="btn btn-primary" onclick="openAddModal()">&#10010; Add Student</button>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Reg No</th>
+                        <th>Name</th>
+                        <th>Math</th>
+                        <th>Science</th>
+                        <th>English</th>
+                        <th>History</th>
+                        <th>Geography</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="studentTable">
+                    <tr>
+                        <td colspan="8" class="empty-state">
+                            <div class="icon">&#128203;</div>
+                            <p>Loading students...</p>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Add/Edit Modal -->
+    <div class="modal-overlay" id="studentModal">
+        <div class="modal">
+            <h3 id="modalTitle">Add Student</h3>
+            <form id="studentForm" onsubmit="return false;">
+                <input type="hidden" id="editMode" value="add">
+                <div class="form-group">
+                    <label for="regno">Registration Number</label>
+                    <input type="text" id="regno" required placeholder="e.g. 8011" maxlength="10">
+                </div>
+                <div class="form-group">
+                    <label for="name">Student Name</label>
+                    <input type="text" id="name" required placeholder="Full Name" maxlength="100">
+                </div>
+                <div class="form-group">
+                    <label for="math">Math (0-100)</label>
+                    <input type="number" id="math" min="0" max="100" required placeholder="0-100">
+                </div>
+                <div class="form-group">
+                    <label for="science">Science (0-100)</label>
+                    <input type="number" id="science" min="0" max="100" required placeholder="0-100">
+                </div>
+                <div class="form-group">
+                    <label for="english">English (0-100)</label>
+                    <input type="number" id="english" min="0" max="100" required placeholder="0-100">
+                </div>
+                <div class="form-group">
+                    <label for="history">History (0-100)</label>
+                    <input type="number" id="history" min="0" max="100" required placeholder="0-100">
+                </div>
+                <div class="form-group">
+                    <label for="geography">Geography (0-100)</label>
+                    <input type="number" id="geography" min="0" max="100" required placeholder="0-100">
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-danger" onclick="closeModal()">Cancel</button>
+                    <button type="button" class="btn btn-success" onclick="saveStudent()">Save</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script>
+        initStudentsPage();
+    </script>
+</body>
+</html>

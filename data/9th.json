@@ -1,0 +1,119 @@
+[
+    {
+        "regno": "9001",
+        "name": "Rahul Verma",
+        "math": 88,
+        "science": 82,
+        "english": 79,
+        "history": 85,
+        "geography": 90
+    },
+    {
+        "regno": "9002",
+        "name": "Divya Menon",
+        "math": 92,
+        "science": 89,
+        "english": 94,
+        "history": 88,
+        "geography": 86
+    },
+    {
+        "regno": "9003",
+        "name": "Karan Malhotra",
+        "math": 75,
+        "science": 70,
+        "english": 68,
+        "history": 72,
+        "geography": 74
+    },
+    {
+        "regno": "9004",
+        "name": "Ishita Rao",
+        "math": 81,
+        "science": 85,
+        "english": 90,
+        "history": 78,
+        "geography": 82
+    },
+    {
+        "regno": "9005",
+        "name": "Siddharth Jain",
+        "math": 67,
+        "science": 72,
+        "english": 65,
+        "history": 70,
+        "geography": 68
+    },
+    {
+        "regno": "9006",
+        "name": "Neha Chauhan",
+        "math": 94,
+        "science": 91,
+        "english": 96,
+        "history": 89,
+        "geography": 93
+    },
+    {
+        "regno": "9007",
+        "name": "Aditya Bose",
+        "math": 73,
+        "science": 78,
+        "english": 70,
+        "history": 75,
+        "geography": 71
+    },
+    {
+        "regno": "9008",
+        "name": "Pooja Tiwari",
+        "math": 86,
+        "science": 83,
+        "english": 88,
+        "history": 81,
+        "geography": 85
+    },
+    {
+        "regno": "9009",
+        "name": "Manish Pandey",
+        "math": 60,
+        "science": 58,
+        "english": 62,
+        "history": 55,
+        "geography": 59
+    },
+    {
+        "regno": "9010",
+        "name": "Ritu Saxena",
+        "math": 79,
+        "science": 84,
+        "english": 76,
+        "history": 82,
+        "geography": 80
+    },
+    {
+        "regno": "9012",
+        "name": "Swati Kulkarni",
+        "math": 83,
+        "science": 80,
+        "english": 78,
+        "history": 76,
+        "geography": 81
+    },
+    {
+        "regno": "9013",
+        "name": "Nikhil Banerjee",
+        "math": 68,
+        "science": 65,
+        "english": 72,
+        "history": 60,
+        "geography": 63
+    },
+    {
+        "regno": "9015",
+        "name": "Varun Kapoor",
+        "math": 77,
+        "science": 74,
+        "english": 80,
+        "history": 73,
+        "geography": 76
+    }
+]

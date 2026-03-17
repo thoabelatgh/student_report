@@ -1,0 +1,92 @@
+[
+    {
+        "regno": "8001",
+        "name": "Chaithra Koriar",
+        "math": 85,
+        "science": 78,
+        "english": 92,
+        "history": 88,
+        "geography": 76
+    },
+    {
+        "regno": "8002",
+        "name": "Priya Patel",
+        "math": 90,
+        "science": 95,
+        "english": 88,
+        "history": 82,
+        "geography": 91
+    },
+    {
+        "regno": "8003",
+        "name": "Rohit Kumar",
+        "math": 72,
+        "science": 68,
+        "english": 75,
+        "history": 70,
+        "geography": 65
+    },
+    {
+        "regno": "8004",
+        "name": "Sneha Gupta",
+        "math": 88,
+        "science": 82,
+        "english": 90,
+        "history": 85,
+        "geography": 87
+    },
+    {
+        "regno": "8005",
+        "name": "Amit Singh",
+        "math": 65,
+        "science": 70,
+        "english": 60,
+        "history": 72,
+        "geography": 68
+    },
+    {
+        "regno": "8006",
+        "name": "Kavya Nair",
+        "math": 95,
+        "science": 92,
+        "english": 98,
+        "history": 90,
+        "geography": 94
+    },
+    {
+        "regno": "8007",
+        "name": "Arjun Reddy",
+        "math": 78,
+        "science": 75,
+        "english": 80,
+        "history": 73,
+        "geography": 77
+    },
+    {
+        "regno": "8008",
+        "name": "Meera Joshi",
+        "math": 82,
+        "science": 88,
+        "english": 85,
+        "history": 80,
+        "geography": 83
+    },
+    {
+        "regno": "8009",
+        "name": "Vikram Das",
+        "math": 70,
+        "science": 65,
+        "english": 72,
+        "history": 68,
+        "geography": 60
+    },
+    {
+        "regno": "8010",
+        "name": "Ananya Iyer",
+        "math": 93,
+        "science": 90,
+        "english": 87,
+        "history": 95,
+        "geography": 92
+    }
+]
